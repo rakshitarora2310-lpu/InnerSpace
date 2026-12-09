@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="Illustrated angry cat">
+<defs><radialGradient id="b"><stop stop-color="#98546a"/><stop offset="1" stop-color="#241838"/></radialGradient></defs>
+<rect width="360" height="220" rx="18" fill="url(#b)"/><circle cx="180" cy="110" r="99" fill="#ffffff" opacity=".07"/><circle cx="180" cy="110" r="115" stroke="#ffffff" opacity=".12" fill="none"/>
+<g fill="#f5d6fe" font-family="sans-serif" font-size="27" opacity=".85"><text x="35" y="70">✧</text><text x="289" y="147">☕</text></g>
+<ellipse cx="180" cy="209" rx="110" ry="15" fill="#170e2e" opacity=".35"/>
+<path d="M94 190Q100 165 126 161h108q26 4 32 29v30H94Z" fill="#e9aa8e"/>
+<path d="M91 112L92 30Q96 15 113 31l46 35Q180 61 201 66l46-35q17-16 21-1l1 82q5 72-89 83Q86 184 91 112Z" fill="#e9aa8e" stroke="#392843" stroke-width="4" stroke-linejoin="round"/>
+<path d="M105 47l36 30-31 15Z M255 47l-36 30 31 15Z" fill="#d68da8" opacity=".75"/>
+<path d="M170 74l10 17 10-17" fill="none" stroke="#71516d" stroke-width="4" opacity=".45"/>
+<ellipse cx="118" cy="147" rx="15" ry="7" fill="#e88fab" opacity=".65"/><ellipse cx="242" cy="147" rx="15" ry="7" fill="#e88fab" opacity=".65"/>
+<g stroke="#392843" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M121 108l34 11M205 119l34-11" fill="none"/><ellipse cx="139" cy="126" rx="10" ry="8" fill="#392b51"/><ellipse cx="222" cy="126" rx="10" ry="8" fill="#392b51"/><path d="M165 159q15-13 30 0" fill="none"/></g>
+<path d="M174 135q6-5 12 0l-6 7Z" fill="#a05b78"/><g stroke="#554058" stroke-width="2" opacity=".6" stroke-linecap="round"><path d="M113 139l-25-5m26 12-28 3M247 139l25-5m-26 12 28 3"/></g>
+</svg>
